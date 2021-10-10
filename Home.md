@@ -1,3 +1,5 @@
+**Important:** Use `fetch-depth: '0'` for repo checkout. ([details](https://github.com/aormsby/hugo-deploy-to-pages/wiki/Configuration#setup-notes))
+
 # Features
 
 ## Updates in v2
@@ -41,7 +43,3 @@ Suggestions for more tests are welcome! Please [open an issue](https://github.co
 ## Possible Upcoming Features
 
 I'm not sure! If you have any ideas for improvement, please [open an issue](https://github.com/aormsby/hugo-deploy-to-pages/issues) with your feature request. I'm happy to consider further additions to this action.
-
-## Git Shallow Clone Challenge!
-
-[TBD]
