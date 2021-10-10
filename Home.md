@@ -42,6 +42,6 @@ Suggestions for more tests are welcome! Please [open an issue](https://github.co
 
 I'm not sure! If you have any ideas for improvement, please [open an issue](https://github.com/aormsby/hugo-deploy-to-pages/issues) with your feature request. I'm happy to consider further additions to this action.
 
-## Git Submodule Challenge!
+## Git Shallow Clone Challenge!
 
 [TBD]
