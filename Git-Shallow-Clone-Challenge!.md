@@ -6,7 +6,7 @@ A known issue with this action is that it can't handle building with shallow clo
 
 The problem is with merging changes from the source branch into the release branch. If we don't have a deep enough branch history for the source, release, and submodule branches, the merge fails because it doesn't have enough information to resolve the conflicts that arise (particularly conflicts merging the submodule directory). Until we find a way to solve this issue, we must always clone the entire history of a repo for this action to succeed.
 
-I'd like to find a way to modify the action to achieve these goals:
+I'd like to find a way to modify the action and achieve these goals:
 
 - Remove `fetch-depth: 0` to make shallow clones
 - Deepen the clone(s) history enough to make the merge work
@@ -27,13 +27,17 @@ All I ask is that you don't change the 2 original workflows, 'Full Depth' and 'S
 
 If you run 'Full Depth', you can see the action succeed without errors.
 
-********* images *********
-********* images *********
+![Run full depth action](https://github.com/aormsby/hugo-deploy-to-pages/wiki/img/run-full-depth.png)
+
+![Full depth success output](img/full-depth-success.png)
+
+![asdf](https://imgsv.imaging.nikon.com/lineup/coolpix/p/p7000/img/sample/img_02_b.jpg)
 
 If you run 'Shallow Depth', you can see the action fail with errors.
 
-********* images *********
-********* images *********
+![Run shallow depth action](/wiki/img/run-shallow-depth.png)
+
+![Full shallow success output](/wiki/img/shallow-depth-failure.png)
 
 **Important:** You have to make a project change on the project source branch ('main') for the deploy action to attempt a build. If there are no changes (no new commits), the action will exit without doing anything. I recommend modifying, adding, or deleting things in the 'content' folder for something quick and easy. (I may create another workflow to do something like this automatically.)
 
