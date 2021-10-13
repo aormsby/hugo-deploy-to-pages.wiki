@@ -27,17 +27,23 @@ All I ask is that you don't change the 2 original workflows, 'Full Depth' and 'S
 
 If you run 'Full Depth', you can see the action succeed without errors.
 
-![Run full depth action](https://github.com/aormsby/hugo-deploy-to-pages/wiki/img/run-full-depth.png)
+[[https://github.com/aormsby/hugo-deploy-to-pages/blob/main/wiki/img/run-full-depth.png|run full depth workflow]]
 
-![Full depth success output](img/full-depth-success.png)
+---
 
-![asdf](https://imgsv.imaging.nikon.com/lineup/coolpix/p/p7000/img/sample/img_02_b.jpg)
+[[https://github.com/aormsby/hugo-deploy-to-pages/blob/main/wiki/img/full-depth-success.png|successful full depth output]]
+
+---
 
 If you run 'Shallow Depth', you can see the action fail with errors.
 
-![Run shallow depth action](/wiki/img/run-shallow-depth.png)
+[[https://github.com/aormsby/hugo-deploy-to-pages/blob/main/wiki/img/run-shallow-depth.png|run shallow depth workflow]]
 
-![Full shallow success output](/wiki/img/shallow-depth-failure.png)
+---
+
+[[https://github.com/aormsby/hugo-deploy-to-pages/blob/main/wiki/img/shallow-depth-failure.png|failed shallow depth output]]
+
+---
 
 **Important:** You have to make a project change on the project source branch ('main') for the deploy action to attempt a build. If there are no changes (no new commits), the action will exit without doing anything. I recommend modifying, adding, or deleting things in the 'content' folder for something quick and easy. (I may create another workflow to do something like this automatically.)
 
