@@ -1,5 +1,7 @@
 CODER, I challenge you in the name of internet glory! Can you solve the shallow clone problem?
 
+Here's my shortened [Stack Overflow post](https://stackoverflow.com/questions/69600742/i-need-to-merge-2-branches-of-a-git-repo-but-shallow-branch-history-is-causing) if you want to add to the conversation there.
+
 ### What's the problem?
 
 A known issue with this action is that it can't handle building with shallow clones. That's why `fetch-depth: 0` is currently required in the checkout step.
