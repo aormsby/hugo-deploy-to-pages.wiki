@@ -76,7 +76,7 @@ New outputs can be added on request. Please [open an issue](https://github.com/a
 
 ## Fetch Depth
 
-The only major setup note I have right now is that you **must* use `fetch-depth:0` in your checkout step. I'm currently having [trouble managing shallow repo clones](https://github.com/aormsby/hugo-deploy-to-pages/wiki/Git-Shallow-Clone-Challenge!) within the action, and if you don't have a deep enough clone of the repo you will encounter unexpected problems in your build (such as earlier commits not being accounted for in the merge step to the release branch).
+The only major setup note I have right now is that you **must* use `fetch-depth:0` in your checkout step. I'm currently having [trouble managing shallow repo clones](https://github.com/aormsby/hugo-deploy-to-pages/wiki/Git-Shallow-Clone-Challenge) within the action, and if you don't have a deep enough clone of the repo you will encounter unexpected problems in your build (such as earlier commits not being accounted for in the merge step to the release branch).
 
 --
 
