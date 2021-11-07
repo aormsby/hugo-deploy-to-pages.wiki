@@ -4,7 +4,7 @@
 
 ## Updates in v2
 
-**Important:** Some input variable names were changed for v2 to improve clarity. Please see the [input change table](https://github.com/aormsby/Fork-Sync-With-Upstream-action/wiki/Configuration#input-change-table-v2---v3) for reference.
+**Important:** Some input variable names were changed for v2 to improve clarity. Please see the [input change table](https://github.com/aormsby/hugo-deploy-to-pages/wiki/Configuration#input-change-table-v1---v2) for reference.
 
 The update to v2 brings the following functionality --
 
